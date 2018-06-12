@@ -43,3 +43,17 @@ angular像vue全家桶一样需要引入很多模块,才可以顺利的用起来
   </body>
 </html>
 ```
+
+### angular远程读取数据，了解一下：
+```
+// 简单的 GET 请求，可以改为 POST
+$http({
+    method: 'GET',
+    url: '/someUrl'
+}).then(function successCallback(response) {
+        // 请求成功执行代码
+    }, function errorCallback(response) {
+        // 请求失败执行代码
+});
+
+```
