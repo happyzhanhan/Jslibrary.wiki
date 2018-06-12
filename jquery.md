@@ -1,5 +1,6 @@
 ### 这个可是市场占有量很大的一个库了。
-`<script type="text/javascript" src="jquery.js"></script>
+`
+<script type="text/javascript" src="jquery.js"></script>
  <script type="text/javascript">
  $(document).ready(function(){
    $("p").click(function(){
