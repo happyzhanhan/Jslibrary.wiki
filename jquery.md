@@ -16,3 +16,44 @@
 * [jquery初学者教程-W3school](http://www.w3school.com.cn/jquery/)入门学习；
 * [jquery特效下载网站](http://www.jq22.com/)我经常下载的一个网站；
 
+### 基本的ajax格式：
+```
+$.ajax({ 
+ url: "test.html",
+ context: document.body, 
+ success: function(){
+   conosole.log('success');
+}});
+```
+#### 我常用的格式
+```
+$(function(){
+
+  configUrl = "http://abcd/a/";
+	
+  var $phone="15157181986",$loginPassword="123456";
+  var $data = {"phone":$phone,"loginPassword":$loginPassword};//请求之前，数据拼装好，如果为空 则 $data={};
+ 
+  $data = safetyData($data);
+
+  $.ajax({  
+		type : "get",  
+		async:false,  
+		url : configUrl+"/login.html",  
+		dataType : "jsonp", 
+		jsonp: "callback",
+		data:$data,
+		success:function(data){  
+			console.log(data); 
+			if(data != undefined && data.code != undefined && data.code == 200){
+				alert("登录成功");
+			}
+		},  
+		error:function(){  
+			alert('fail');  
+		}  
+	});  
+	
+
+});  
+```
