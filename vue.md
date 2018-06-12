@@ -7,6 +7,16 @@
 * [vuex](http://vuex.vuejs.org),Vuex 已经集成到 Vue 的官方调试工具vue Devtools，可以轻松的查看项目中的Vuex状态变化情况。
 * 再加上构建工具vue-cli，就是一个完整的vue项目的核心构成。
 
+### 开始
+```
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.16/dist/vue.js"></script>
+```
+
+```
+# 最新稳定版
+$ npm install vue
+```
+
 #### 我的vue格式：
 ```
 
@@ -49,7 +59,8 @@
             //ajax接口：分类列表显示
             get:function get(){
                 var _this = this;
-                this.$http.post(url, {id:1263,name:0}, { emulateJSON: true }).then(function (response) {
+                this.$http.post(url, {id:1263,name:0}, { emulateJSON: true })
+                .then(function (response) {
                     // 响应成功回调
                     _this.common= response.body.data.rows;
                     console.log(_this.common);
