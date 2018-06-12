@@ -1,4 +1,5 @@
-angular不像vue全家桶包含那么多的js,才可以顺利的用起来，我们来看一下angular的功能：
+请先阅读[《angular的API》](http://www.angularjs.net.cn/api/),或者跟着[菜鸟教程](http://www.runoob.com/angularjs/angularjs-http.html)一步一步学习。</br>
+angular像vue全家桶一样需要引入很多模块,才可以顺利的用起来，我们来看一下angular的功能：
 
 |模块名|	描述|
 |:-----:|:--------|
