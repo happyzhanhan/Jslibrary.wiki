@@ -1,5 +1,5 @@
 ### 这个可是市场占有量很大的一个库了。
-`
+```
 <script type="text/javascript" src="jquery.js"></script>
  <script type="text/javascript">
  $(document).ready(function(){
@@ -8,7 +8,7 @@
    });
  });
 </script>
-`
+```
 ### 具体方法就不赘述了，建议参看：
 * [jquery方法查询手册](http://jquery.cuishifeng.cn/)这个我经常用；
 * [jquery官网下载](https://jquery.com/)建议还是下载官网的版本；
