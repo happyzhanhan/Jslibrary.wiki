@@ -63,7 +63,7 @@ $(function(){
 		data:$data,
 		success:function(data){  
 			console.log(data); 
-			if(data != undefined && data.code != undefined && data.code == 200){
+			if(data != undefined && data.code == 200){
 				alert("登录成功");
 			}
 		},  
