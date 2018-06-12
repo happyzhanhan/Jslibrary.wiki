@@ -12,7 +12,7 @@ React 是 React 库的入口。如果你用 <script> 标签来加载 React，这
   );
 </script>
 ```
-
+####  npm安装
 ```
 npm install -g create-react-app
 create-react-app my-app
@@ -24,7 +24,6 @@ npm init
 npm install --save react react-dom
 ```
 
-#### 开始使用
 ```
 import React from 'react';
 import ReactDOM from 'react-dom';
