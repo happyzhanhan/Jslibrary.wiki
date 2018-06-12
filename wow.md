@@ -5,6 +5,7 @@
 * 1.依赖animate.css，
 ```
 <link rel="stylesheet" href="css/animate.min.css">
+<script type="text/javascript" src="js/wow.min.js"></script>
 ```
 * 2.行间使用class,
 ```
