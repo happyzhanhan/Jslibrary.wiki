@@ -15,8 +15,8 @@ setSlist(arr) {
   name 刚才修改的位置
   data 需要保存的数据
 */
-> Vue.set(this.list, name, data);
-> this.$set(this.list, name, data);
+ Vue.set(this.list, name, data);
+ this.$set(this.list, name, data);
 ```
 ```
 /*
